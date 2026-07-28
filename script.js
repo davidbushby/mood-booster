@@ -6,6 +6,7 @@ const messages = [
   "This moment doesn't define you.",
   "You're allowed to rest.",
   "Your effort matters, even unseen.",
+"Howdy tiger"
 ];
 
 const colors = [
