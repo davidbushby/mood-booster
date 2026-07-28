@@ -26,3 +26,8 @@ button.addEventListener("click", () => {
   messageEl.textContent = message;
   document.body.style.background = `linear-gradient(135deg, ${c1}, ${c2})`;
 });
+const resetBtn = document.getElementById("reset-btn");
+resetBtn.addEventListener("click", () => {
+  messageEl.textContent = "Press the button for a boost.";
+  document.body.style.background = "linear-gradient(135deg, #6a5cff, #ff5ca8)";
+});
